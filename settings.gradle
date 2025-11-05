@@ -1,0 +1,35 @@
+pluginManagement {
+    repositories {
+        // Remove problematic google() and use direct URLs
+        maven { url 'https://dl.google.com/dl/android/maven2/' }
+        mavenCentral()
+        gradlePluginPortal()
+        // Additional reliable repositories
+        maven { url 'https://repo1.maven.org/maven2/' }
+        maven { url 'https://plugins.gradle.org/m2/' }
+        // Aliyun mirror for better connectivity in some regions
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // Remove problematic google() and use direct URLs
+        maven { url 'https://dl.google.com/dl/android/maven2/' }
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        // Additional reliable repositories
+        maven { url 'https://repo1.maven.org/maven2/' }
+        // Aliyun mirrors for better connectivity
+        maven { url 'https://maven.aliyun.com/repository/google' }
+        maven { url 'https://maven.aliyun.com/repository/central' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        // Additional fallback repositories
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots' }
+        maven { url 'https://oss.sonatype.org/content/repositories/releases' }
+    }
+}
+
+rootProject.name = "5 star"
+include ':app'
